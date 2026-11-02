@@ -1,0 +1,22 @@
+﻿.header { display: flex; justify-content: space-between; align-items: center; }
+.nav { display: flex; align-items: center; gap: 14px; }
+.nav a { color: inherit; }
+.form { display: flex; flex-direction: column; gap: 14px; max-width: 380px; }
+.form label { display: flex; flex-direction: column; gap: 4px; font-size: 14px; }
+.form input, .form select { padding: 8px; font-size: 15px; }
+.form button, .btn { padding: 10px 16px; cursor: pointer; }
+.row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.table { width: 100%; border-collapse: collapse; }
+.table th, .table td { border-bottom: 1px solid #ddd; padding: 8px; text-align: left; }
+.badge { padding: 2px 8px; border-radius: 10px; font-size: 12px; background: #eee; }
+.badge.PAID { background: #d4f4dd; }
+.badge.PENDING { background: #fff2cc; }
+.badge.PAYMENT_FAILED { background: #f8d7da; }
+.success { color: #1e8e3e; }
+.muted { opacity: 0.7; font-size: 13px; }
+
+.qty-input { width: 70px; padding: 8px; font-size: 15px; }
+.review { border-bottom: 1px solid #ddd; padding: 10px 0; text-align: left; }
+.radio-row { display: flex; gap: 10px; align-items: flex-start; border: 1px solid #ccc; border-radius: 8px; padding: 10px; margin-bottom: 8px; text-align: left; }
+.panel { border: 1px solid #ccc; border-radius: 10px; padding: 16px; margin: 16px 0; text-align: left; }
+.qty-btn { padding: 2px 10px; cursor: pointer; }
