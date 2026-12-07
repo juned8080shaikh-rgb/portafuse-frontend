@@ -1,5 +1,5 @@
 .header {
-  border-bottom: 1px solid #d9d7f0;
+  border-bottom: 1px solid #2a2a2a;
   padding: 14px 24px;
   text-align: left;
 }
@@ -25,7 +25,7 @@
 }
 
 .card {
-  border: 1px solid #d9d7f0;
+  border: 1px solid #2a2a2a;
   border-radius: 10px;
   padding: 12px;
 }
@@ -66,7 +66,7 @@
 }
 
 .error {
-  color: #c0392b;
+  color: #f87171;
 }
 
 a.card {
@@ -76,7 +76,7 @@ a.card {
 }
 
 a.card:hover {
-  border-color: #6366f1;
+  border-color: #ef4444;
 }
 
 .detail {
@@ -103,12 +103,12 @@ a.card:hover {
 }
 
 .stock.in {
-  color: #1e8e3e;
+  color: #4ade80;
   font-weight: 600;
 }
 
 .stock.out {
-  color: #c0392b;
+  color: #f87171;
   font-weight: 600;
 }
 
@@ -116,12 +116,12 @@ a.card:hover {
   flex-wrap: wrap;
   gap: 16px;
   padding: 18px max(24px, calc((100% - 1192px) / 2));
-  border-bottom: 1px solid #dcd9f3;
-  background: #f8f7fd;
+  border-bottom: 1px solid #2a2a2a;
+  background: #111111;
 }
 
 .logo {
-  color: #1e1b4b;
+  color: #ffffff;
   font-size: 25px;
   letter-spacing: -1px;
 }
@@ -141,10 +141,10 @@ a.card:hover {
 
 .nav button {
   padding: 7px 12px;
-  border: 1px solid #d9d7f0;
+  border: 1px solid #3a3a3a;
   border-radius: 6px;
-  background: #eceafb;
-  color: #1e1b4b;
+  background: #1f1f1f;
+  color: #ffffff;
   cursor: pointer;
 }
 
@@ -162,7 +162,6 @@ a.card:hover {
     font-size: 13px;
   }
 }
-
 /*﻿.header {
   border-bottom: 1px solid #ccc;
   padding: 14px 24px;
