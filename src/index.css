@@ -2,9 +2,9 @@
   font-family: system-ui, "Segoe UI", Roboto, sans-serif;
   font-size: 16px;
   line-height: 1.5;
-  color: #2b2a4a;
-  background: #f3f2fb;
-  color-scheme: light;
+  color: #ffffff;
+  background: #0a0a0a;
+  color-scheme: dark;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -28,7 +28,7 @@ body {
 h1,
 h2,
 h3 {
-  color: #1e1b4b;
+  color: #ffffff;
   line-height: 1.2;
 }
 
@@ -58,14 +58,13 @@ button:disabled {
 }
 
 a {
-  color: #4338ca;
+  color: #ffffff;
 }
 
 :focus-visible {
-  outline: 3px solid #6366f1;
+  outline: 3px solid #f87171;
   outline-offset: 3px;
 }
-
 
 /*:root {
   font-family: system-ui, "Segoe UI", Roboto, sans-serif;
