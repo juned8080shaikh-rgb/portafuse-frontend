@@ -13,7 +13,7 @@
   gap: 40px;
   padding: 52px;
   border-radius: 24px;
-  background: #1e1b4b;
+  background: #dc2626;
   color: #fff;
 }
 
@@ -24,7 +24,7 @@
 }
 
 .shop-hero .shop-eyebrow {
-  color: #fcd34d;
+  color: #ffffff;
 }
 
 .shop-hero h1 {
@@ -39,7 +39,7 @@
 
 .shop-hero-description {
   max-width: 440px;
-  color: #dcdaf5;
+  color: #ffffff;
   line-height: 1.7;
 }
 
@@ -51,8 +51,8 @@
   padding: 12px 20px;
   border: 0;
   border-radius: 8px;
-  background: #fcd34d;
-  color: #1e1b4b;
+  background: #0a0a0a;
+  color: #ffffff;
   font: inherit;
   font-weight: 700;
   text-decoration: none;
@@ -60,18 +60,18 @@
 }
 
 .shop-primary:hover {
-  background: #fbbf24;
+  background: #262626;
 }
 
 .shop-hero-note {
   padding: 32px;
-  border: 1px solid #5b57a3;
+  border: 1px solid #fca5a5;
   border-radius: 16px;
-  background: #2e2a6b;
+  background: #b91c1c;
 }
 
 .shop-hero-note span {
-  color: #fcd34d;
+  color: #ffffff;
   font-size: 11px;
   letter-spacing: 2px;
 }
@@ -84,7 +84,7 @@
 }
 
 .shop-hero-note p {
-  color: #dcdaf5;
+  color: #ffffff;
   line-height: 1.6;
 }
 
@@ -102,7 +102,7 @@
 }
 
 .shop-section-heading .shop-eyebrow {
-  color: #4338ca;
+  color: #f87171;
 }
 
 .shop-section-heading h2 {
@@ -114,7 +114,7 @@
 
 .shop-count,
 .shop-rating {
-  color: #5f5e7a;
+  color: #d4d4d4;
   font-size: 13px;
 }
 
@@ -128,7 +128,7 @@
   padding: 10px 20px;
   border: 0;
   border-radius: 8px;
-  background: #1e1b4b;
+  background: #dc2626;
   color: #fff;
   font: inherit;
   font-weight: 600;
@@ -146,10 +146,10 @@
 
 .shop-pagination button {
   padding: 10px 16px;
-  border: 1px solid #d9d7f0;
+  border: 1px solid #3a3a3a;
   border-radius: 8px;
-  background: #fff;
-  color: #1e1b4b;
+  background: #171717;
+  color: #ffffff;
   cursor: pointer;
 }
 
@@ -181,10 +181,10 @@
 .shop-controls select {
   min-height: 46px;
   padding: 10px 14px;
-  border: 1px solid #d9d7f0;
+  border: 1px solid #3a3a3a;
   border-radius: 8px;
-  background: #fff;
-  color: #2b2a4a;
+  background: #171717;
+  color: #ffffff;
   font: inherit;
 }
 
@@ -197,18 +197,18 @@
 
 .shop-categories button {
   padding: 9px 18px;
-  border: 1px solid #d9d7f0;
+  border: 1px solid #3a3a3a;
   border-radius: 24px;
-  background: #fff;
-  color: #4a4870;
+  background: #171717;
+  color: #ffffff;
   font: inherit;
   font-size: 13px;
   cursor: pointer;
 }
 
 .shop-categories button[aria-pressed="true"] {
-  border-color: #1e1b4b;
-  background: #1e1b4b;
+  border-color: #dc2626;
+  background: #dc2626;
   color: #fff;
 }
 
@@ -220,17 +220,17 @@
 
 .shop-card {
   overflow: hidden;
-  border: 1px solid #dcd9f3;
+  border: 1px solid #2a2a2a;
   border-radius: 14px;
-  background: #fff;
-  color: #2b2a4a;
+  background: #141414;
+  color: #ffffff;
   text-decoration: none;
   transition: border-color 150ms ease, box-shadow 150ms ease;
 }
 
 .shop-card:hover {
-  border-color: #8b88d6;
-  box-shadow: 0 8px 24px #1e1b4b12;
+  border-color: #ef4444;
+  box-shadow: 0 8px 24px #dc262633;
 }
 
 .shop-image {
@@ -240,7 +240,7 @@
   justify-content: center;
   height: 220px;
   padding: 28px;
-  background: #eeedf9;
+  background: #1f1f1f;
 }
 
 .shop-image img {
@@ -250,7 +250,7 @@
 }
 
 .shop-image-placeholder {
-  color: #66647f;
+  color: #d4d4d4;
   font-size: 14px;
 }
 
@@ -260,8 +260,8 @@
   left: 12px;
   padding: 5px 8px;
   border-radius: 5px;
-  background: #fef3c7;
-  color: #78350f;
+  background: #dc2626;
+  color: #ffffff;
   font-size: 11px;
   font-weight: 800;
 }
@@ -271,7 +271,7 @@
 }
 
 .shop-category {
-  color: #66647f;
+  color: #d4d4d4;
   font-size: 11px;
   font-weight: 700;
   text-transform: uppercase;
@@ -298,7 +298,7 @@
 }
 
 .shop-prices del {
-  color: #6f6d88;
+  color: #a3a3a3;
   font-size: 13px;
 }
 
@@ -308,16 +308,16 @@
   flex-wrap: wrap;
   gap: 8px;
   padding-top: 14px;
-  border-top: 1px solid #ebe9f8;
+  border-top: 1px solid #2a2a2a;
   font-size: 12px;
 }
 
 .shop-in-stock {
-  color: #287442;
+  color: #4ade80;
 }
 
 .shop-out-stock {
-  color: #ad3434;
+  color: #f87171;
 }
 
 .shop-view {
@@ -326,13 +326,13 @@
 
 .shop-message {
   padding: 48px 20px;
-  border: 1px dashed #cfcdea;
+  border: 1px dashed #404040;
   border-radius: 12px;
   text-align: center;
 }
 
 .shop :is(a, button, input, select):focus-visible {
-  outline: 3px solid #6366f1;
+  outline: 3px solid #f87171;
   outline-offset: 4px;
 }
 
